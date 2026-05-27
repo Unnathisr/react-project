@@ -1,0 +1,111 @@
+.inventory-page {
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.inventory-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.inventory-content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.inventory-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.inventory-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.item-code-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item-thumbnail {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #94a3b8;
+}
+
+.item-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-code-text {
+  font-weight: 500;
+  color: #334155;
+}
+
+.inventory-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.inventory-progress-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inventory-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.inventory-progress-label {
+  color: #475569;
+  font-weight: 500;
+}
+
+.inventory-progress-value {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.inventory-progress-value span {
+  color: #64748b;
+  font-weight: normal;
+  margin-left: 4px;
+}
+
+.inventory-progress-track {
+  height: 6px;
+  background-color: #f1f5f9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.inventory-progress-fill {
+  height: 100%;
+  border-radius: 3px;
+}

@@ -1,0 +1,63 @@
+.payables-content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.payables-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0; /* prevent flex blowout */
+}
+
+.payables-side {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.tabs-container {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1px; /* Align active border with bottom border */
+}
+
+.tab-btn {
+  padding: 8px 0 16px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  position: relative;
+  transition: var(--transition);
+}
+
+.tab-btn:hover {
+  color: var(--text-main);
+}
+
+.tab-btn.active {
+  color: var(--primary);
+}
+
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary);
+  border-radius: 2px 2px 0 0;
+}
+
+@media (max-width: 1200px) {
+  .payables-content {
+    flex-direction: column;
+  }
+  
+  .payables-side {
+    width: 100%;
+  }
+}

@@ -1,0 +1,112 @@
+.po-page {
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.po-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.po-content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.po-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.po-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.received-progress-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.received-progress-text {
+  font-size: 13px;
+  color: #334155;
+  min-width: 35px;
+  text-align: right;
+}
+
+.received-progress-bar {
+  width: 60px;
+  height: 6px;
+  background-color: #f1f5f9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.received-progress-fill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.top-vendors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.vendor-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.vendor-rank {
+  color: #94a3b8;
+  font-weight: 500;
+  width: 16px;
+}
+
+.vendor-name {
+  color: #334155;
+  font-weight: 500;
+  flex: 1;
+}
+
+.vendor-amount {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.payment-status-text {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.payment-status-pending {
+  color: #f59e0b;
+}
+
+.payment-status-partial {
+  color: #3b82f6;
+}
+
+.payment-status-paid {
+  color: #10b981;
+}
+
+.payment-status-none {
+  color: #94a3b8;
+}

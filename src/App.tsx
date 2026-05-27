@@ -1,25 +1,79 @@
-import React from 'react';
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import DashboardLayout from './components/layout/DashboardLayout';
+import Ledger from './pages/Ledger';
+import Payables from './pages/Payables';
+import Receivables from './pages/Receivables';
+import Reports from './pages/Reports';
+import Employees from './pages/Employees';
+import Payroll from './pages/Payroll';
+import Leave from './pages/Leave';
+import Attendance from './pages/Attendance';
+import PurchaseOrders from './pages/PurchaseOrders';
+import Inventory from './pages/Inventory';
+import Vendors from './pages/Vendors';
+import Forecasting from './pages/Forecasting';
+import ProjectsList from './pages/ProjectsList';
+import ResourcePlanning from './pages/ResourcePlanning';
+import Users from './pages/Users';
+import Roles from './pages/Roles';
+import Integrations from './pages/Integrations';
+import GeneralSettings from './pages/GeneralSettings';
 import './App.css';
 
 function App() {
+  const [activePage, setActivePage] = useState('general');
+
+  const renderPage = () => {
+    switch (activePage) {
+      case 'ledger':
+        return <Ledger />;
+      case 'payables':
+        return <Payables />;
+      case 'receivables':
+        return <Receivables />;
+      case 'reports':
+        return <Reports />;
+      case 'employees':
+        return <Employees />;
+      case 'payroll':
+        return <Payroll />;
+      case 'leave':
+        return <Leave />;
+      case 'attendance':
+        return <Attendance />;
+      case 'purchase_orders':
+        return <PurchaseOrders />;
+      case 'inventory':
+        return <Inventory />;
+      case 'vendors':
+        return <Vendors />;
+      case 'forecasting':
+        return <Forecasting />;
+      case 'projects_list':
+        return <ProjectsList />;
+      case 'resource_planning':
+        return <ResourcePlanning />;
+      case 'users':
+        return <Users />;
+      case 'roles':
+        return <Roles />;
+      case 'integrations':
+        return <Integrations />;
+      case 'general':
+        return <GeneralSettings />;
+      default:
+        return (
+          <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100%' }}>
+            <h2>Page "{activePage}" is under construction.</h2>
+          </div>
+        );
+    }
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <DashboardLayout activePage={activePage} setActivePage={setActivePage}>
+      {renderPage()}
+    </DashboardLayout>
   );
 }
 

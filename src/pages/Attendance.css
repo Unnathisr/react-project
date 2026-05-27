@@ -1,0 +1,123 @@
+.attendance-page {
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.attendance-content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.attendance-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.attendance-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.status-icon-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.table-legend-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px;
+  border-top: 1px solid #e2e8f0;
+  background: white;
+}
+
+.table-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.attendance-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.attendance-progress-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attendance-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.attendance-progress-label {
+  color: #475569;
+  font-weight: 500;
+}
+
+.attendance-progress-value {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.attendance-progress-track {
+  height: 6px;
+  background-color: #f1f5f9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.attendance-progress-fill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.view-report-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 24px;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.view-report-link:hover {
+  text-decoration: underline;
+}
+
+/* Custom styling to ensure the table legend blends well with table */
+.attendance-page .table-section {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: white;
+}
+
+.attendance-page .table-container {
+  border: none;
+  border-radius: 0;
+}

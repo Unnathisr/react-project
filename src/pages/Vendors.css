@@ -1,0 +1,77 @@
+.vendors-page {
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.vendors-content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+.vendors-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.vendors-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rating-cell {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.vendor-status-active {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.vendor-status-inactive {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.vendors-top-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.vendors-top-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.vendors-top-rank {
+  color: #94a3b8;
+  font-weight: 500;
+  width: 16px;
+}
+
+.vendors-top-name {
+  color: #334155;
+  font-weight: 500;
+  flex: 1;
+}
+
+.vendors-top-amount {
+  color: #1e293b;
+  font-weight: 600;
+}
